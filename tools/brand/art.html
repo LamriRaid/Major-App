@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+  html,body{margin:0;padding:0}
+  .c{position:relative;overflow:hidden}
+  .dark{background-color:#131A26;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px)}
+  .mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+  .word{font-family:Archivo,sans-serif;font-stretch:118%;font-weight:800;color:#F2F5FA;letter-spacing:.06em;text-align:center}
+</style></head><body>
+<script>
+const q = new URLSearchParams(location.search), kind = q.get('k'), S = Number(q.get('s'));
+const grid = Math.round(S / 1024 * 44);               // same blueprint grid, scaled to the canvas
+const chev = (size, color, sw) => `<svg width="${size}" height="${size}" viewBox="0 1 24 24" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13l6-6 6 6M6 19l6-6 6 6"/></svg>`;
+let html = '';
+if (kind === 'icon') html = `<div class="c dark" style="width:${S}px;height:${S}px;background-size:${grid}px ${grid}px"><div class="mark">${chev(S*0.62,'#1E90D2',2.1)}</div></div>`;
+if (kind === 'fg') html = `<div class="c" style="width:${S}px;height:${S}px"><div class="mark">${chev(S*0.62,'#1E90D2',2.1)}</div></div>`;
+if (kind === 'bg') html = `<div class="c dark" style="width:${S}px;height:${S}px;background-size:${grid}px ${grid}px"></div>`;
+if (kind === 'splash') html = `<div class="c dark" style="width:${S}px;height:${S}px;background-size:${Math.round(S/2732*44)}px ${Math.round(S/2732*44)}px">
+  <div class="mark" style="display:flex;flex-direction:column;align-items:center;gap:${S*0.012}px">${chev(S*0.16,'#1E90D2',2.1)}
+  <div class="word" style="font-size:${S*0.045}px;line-height:1">MAJOR</div></div></div>`;
+document.body.innerHTML = html;
+</script></body></html>

@@ -1,0 +1,27 @@
+{
+  "appId": "raid.major.app",
+  "appName": "Major",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#E7ECF4"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#131A26",
+      "showSpinner": false
+    },
+    "SystemBars": {
+      "insetsHandling": "css",
+      "style": "LIGHT",
+      "initialViewportFitValueHint": "cover"
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_major",
+      "iconColor": "#1E90D2"
+    },
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,120 @@
+/* Major — portrait layout (360–430 CSS px).
+ * Safe areas: Capacitor 8 injects --safe-area-inset-* (correct even on WebViews < 140, where
+ * env() is wrong); env() is the fallback in a browser.
+ * Tokens are unchanged from the prototype (SPEC.md §3). Only the arrangement changed.
+ * Repeated inline styles from the prototype are named here as classes; values are identical.
+ */
+
+/* ---------- carried over from the prototype's <helmet> ---------- */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#E7ECF4;font-family:'Hanken Grotesk',ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+input,select{font:inherit;color:inherit}
+a{color:#146BA0}
+a:hover{color:#0F5580}
+.tap{transition:transform .12s ease,background-color .16s ease,border-color .16s ease,box-shadow .16s ease,opacity .16s ease}
+.tap:hover{filter:brightness(.97)}
+.tap:active{transform:translateY(1px)}
+.tap:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.scroll{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#C3CEDD transparent}
+.scroll::-webkit-scrollbar{width:5px}
+.scroll::-webkit-scrollbar-thumb{background:#C3CEDD;border-radius:3px}
+.scroll::-webkit-scrollbar-track{background:transparent}
+/* prototype field; portrait raises it to 44px below (.root .fld), landscape keeps 38px */
+.fld{width:100%;height:38px;border:1px solid #DDE4EF;border-radius:9px;background:#F6F9FC;padding:0 9px;font-size:12px;font-weight:500;outline:none;transition:border-color .15s ease,box-shadow .15s ease}
+.fld:focus{border-color:var(--ac);background:#fff;box-shadow:0 0 0 3px var(--acs)}
+.fld-lg{height:46px;font-size:13.5px}
+.root .fld{height:44px;min-width:0}
+.root .fld-lg{height:46px}
+.file-in{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.toast{animation:toastIn .24s cubic-bezier(.2,.85,.3,1)}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,-12px) scale(.94)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
+@media (prefers-reduced-motion:reduce){.toast{animation:none}.tap{transition:none}}
+
+/* ---------- app frame ---------- */
+.root{position:relative;min-height:100vh;min-height:100dvh;background-color:#E7ECF4;background-image:linear-gradient(rgba(19,26,38,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(19,26,38,.05) 1px,transparent 1px);background-size:22px 22px;background-attachment:fixed;color:#131A26}
+.screen{position:relative;z-index:1;max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:10px;
+  padding:calc(var(--safe-area-inset-top, env(safe-area-inset-top, 0px)) + 16px) 12px calc(var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) + 76px)}
+.dash-bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.dash-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dash-bg div{position:absolute;inset:0;background:#F1F4F9}
+
+/* ---------- type ---------- */
+.mono{font-family:'JetBrains Mono',monospace}
+.hdr{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:10px;min-height:30px}
+.h-title{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:19px;line-height:1;letter-spacing:-.01em}
+.h-kick{font-family:'JetBrains Mono',monospace;font-size:8.5px;font-weight:600;letter-spacing:.14em;color:#4E5A6C;margin-top:4px}
+.lbl{font-family:'JetBrains Mono',monospace;font-size:8.5px;font-weight:600;letter-spacing:.14em;color:#3C4658}
+.meta{font-family:'JetBrains Mono',monospace;font-size:9px;color:#6B7686}
+.flabel{display:block;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.11em;color:#5A6678;margin:10px 0 4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- surfaces ---------- */
+.card{border-radius:14px;background:#fff;border:1px solid #DDE4EF;box-shadow:0 2px 8px rgba(19,26,38,.06);padding:12px;display:flex;flex-direction:column}
+.card-glass{background:rgba(255,255,255,.96)}
+.sec{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.sec-l{display:flex;align-items:center;gap:6px}
+.tick{width:3px;height:11px;border-radius:2px;flex-shrink:0}
+.item{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 11px;border-radius:10px;background:#F8FAFD;border:1px solid #E7EDF5}
+.list{display:flex;flex-direction:column;gap:5px;margin-top:9px}
+.empty{padding:14px 8px;text-align:center;font-size:10.5px;color:#6B7686;line-height:1.35}
+.row{display:flex;gap:8px}
+.grow{flex-grow:1;min-width:0}
+.ell{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* notched meter: track, fill, then the segment-cutting overlay */
+.meter{position:relative;overflow:hidden}
+.meter>i{position:absolute;top:0;bottom:0;left:0}
+.meter>b{position:absolute;inset:0}
+
+.hex{clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.dark{background-color:#131A26;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px)}
+
+/* ---------- buttons ---------- */
+.btn{height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:12.5px;font-weight:700}
+.btn-ac{background:var(--ac);color:#fff}
+.btn-ghost{background:#fff;border:1px solid #DCE3EE;font-size:10.5px;font-weight:600;color:#3C4658;padding:0 12px;border-radius:9px;gap:6px}
+.btn-soft{background:#F2F6FB;border:1px solid #DDE4EF;color:#2A3446;border-radius:10px;font-size:12px;text-decoration:none}
+.chips{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;margin:0 -12px;padding:0 12px}
+.chips::-webkit-scrollbar{display:none}
+.hscroll{display:flex;gap:9px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:9px -12px 0;padding:0 12px 3px}
+.hscroll::-webkit-scrollbar{display:none}
+.hscroll>*{scroll-snap-align:start}
+
+/* ---------- bottom tab bar ---------- */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid #DCE3EE;box-shadow:0 -2px 10px rgba(19,26,38,.04);
+  padding:4px 4px calc(var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) + 4px)}
+.tabbar-in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px}
+.tab{position:relative;height:52px;border-radius:11px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0}
+.tab>i{position:absolute;top:0;left:12px;right:12px;height:3px;border-radius:0 0 2px 2px}
+.tab>span{font-family:'JetBrains Mono',monospace;font-size:7.5px;font-weight:600;letter-spacing:.09em;white-space:nowrap}
+@media (max-width:370px){.tab>span{letter-spacing:.04em}}
+
+/* ---------- calendar cells: full-width tap area, inset visual ---------- */
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.cal-cell{height:50px;padding:2px}
+.cal-cell>span{height:100%;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+
+/* ---------- landscape: the prototype frame, scaled to fit the safe area ---------- */
+.land-stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#E7ECF4;
+  padding:var(--safe-area-inset-top, env(safe-area-inset-top, 0px)) var(--safe-area-inset-right, env(safe-area-inset-right, 0px)) var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) var(--safe-area-inset-left, env(safe-area-inset-left, 0px))}
+.land-frame{position:relative;overflow:hidden;width:844px;height:390px}
+.land-scale{width:844px;height:390px;transform-origin:0 0}
+
+/* ---------- right-to-left (Arabic) ---------- */
+/* Letter-spacing breaks the joins between Arabic letters. */
+[dir=rtl], [dir=rtl] * { letter-spacing: 0 !important; }
+/* Arrows and chevrons point the other way. */
+[dir=rtl] .flip { transform: scaleX(-1); }
+/* Meters fill from the right. */
+[dir=rtl] .meter > i { left: auto; right: 0; }
+[dir=rtl] [style*="bottom:0;left:0;width:"], [dir=rtl] [style*="bottom: 0px; left: 0px; width:"] { left: auto !important; right: 0 !important; }
+/* Alignment written for left-to-right flips with the text. */
+[dir=rtl] [style*="text-align:left"], [dir=rtl] [style*="text-align: left"] { text-align: right !important; }
+[dir=rtl] [style*="text-align:right"], [dir=rtl] [style*="text-align: right"] { text-align: left !important; }
+/* Numbers and units ("220 / 500 XP", "45 MIN") keep their reading order; each label
+   takes its direction from its own first letter. */
+[dir=rtl] .mono, [dir=rtl] [style*="JetBrains Mono"] { unicode-bidi: plaintext; }
+/* Form fields: typed Arabic starts on the right, numbers and dates stay left-to-right. */
+[dir=rtl] input[type=number], [dir=rtl] input[type=date] { direction: ltr; text-align: right; }

@@ -1,0 +1,429 @@
+# English key | French | Arabic      (one line per text; lines starting with # are ignored)
+# Placeholders like {n} must be kept as they are.
+% COMPLETION|% ACCOMPLI|% مكتملة
++10 pages|+10 pages|⁦+10⁩ صفحات
+/ 5 COMPLETED TODAY|/ 5 ACCOMPLIES AUJOURD'HUI|من 5 أُدّيت اليوم
+10 pages read|10 pages lues|قراءة 10 صفحات
+2 500 DA|2 500 DA|⁦2 500⁩ دج
+35 000 DA|35 000 DA|⁦35 000⁩ دج
+12 345 DA|12 345 DA|⁦12 345⁩ دج
+A4 · ONE PAGE ·|A4 · UNE PAGE ·|A4 · صفحة واحدة ·
+ALADHAN.COM|ALADHAN.COM|ALADHAN.COM
+ALL|TOUT|الكل
+All|Tout|الكل
+ASR · MADHAB|ASR · MADHAB|العصر · المذهب
+ATTRIBUTES|ATTRIBUTS|الصفات
+Account|Compte|الحساب
+Add|Ajouter|إضافة
+Add a book below.|Ajoutez un livre ci-dessous.|أضف كتابًا في الأسفل.
+Add a quest above.|Ajoutez une quête ci-dessus.|أضف مهمة في الأعلى.
+Add account|Ajouter un compte|إضافة حساب
+Add an account to record|Ajoutez un compte pour noter|أضف حسابًا لتسجيل
+income and expenses.|revenus et dépenses.|المداخيل والمصاريف.
+Add an account to schedule|Ajoutez un compte pour planifier|أضف حسابًا لجدولة
+payments.|des paiements.|المدفوعات.
+Add an account to record income and expenses.|Ajoutez un compte pour noter revenus et dépenses.|أضف حسابًا لتسجيل المداخيل والمصاريف.
+Add an account to schedule payments. They appear on the calendar.|Ajoutez un compte pour planifier des paiements. Ils apparaissent dans le calendrier.|أضف حسابًا لجدولة المدفوعات. ستظهر في التقويم.
+Add one in Trackers, Books|Ajoutez-en un dans Suivi, Livres|أضف واحدًا في المتابعة، الكتب
+Add transaction|Ajouter une opération|إضافة عملية
+Add a book|Ajouter un livre|إضافة كتاب
+Algeria|Algérie|الجزائر
+Algiers|Alger|الجزائر العاصمة
+Amount|Montant|المبلغ
+Amount in dinars|Montant en dinars|المبلغ بالدينار
+Arabic grammar|Grammaire arabe|النحو العربي
+Ascender|Aventurier|المرتقي
+Attribute levels and total XP|Niveaux des attributs et XP total|مستويات الصفات ومجموع XP
+Author|Auteur|المؤلف
+BADGES|BADGES|الأوسمة
+BALANCE · DA|SOLDE · DA|الرصيد · دج
+BIRTH DATE|DATE DE NAISSANCE|تاريخ الميلاد
+Back|Retour|رجوع
+Background|Arrière-plan|الخلفية
+Balances, transactions, payments|Soldes, opérations, paiements|الأرصدة، العمليات، المدفوعات
+Begin the ascent|Commencer l'ascension|ابدأ الارتقاء
+Bench press|Développé couché|ضغط البنش
+Body|Corps|الجسد
+Mind|Esprit|العقل
+Spirit|Âme|الروح
+Work|Travail|العمل
+Payment|Paiement|دفع
+BDY|COR|جسد
+MND|ESP|عقل
+SPR|ÂME|روح
+WRK|TRV|عمل
+PAY|PAI|دفع
+QST|QUÊ|مهام
+Book finished|Livre terminé|أُنهي الكتاب
+Book title|Titre du livre|عنوان الكتاب
+Books|Livres|الكتب
+CALENDAR|CALENDRIER|التقويم
+CARD COLOUR|COULEUR DE LA CARTE|لون البطاقة
+CHARACTER|PERSONNAGE|الشخصية
+CHARACTER PREVIEW|APERÇU DU PERSONNAGE|معاينة الشخصية
+CHARACTER ›|PERSONNAGE ›|الشخصية ›
+CURRENTLY READING|EN COURS DE LECTURE|أقرأ حاليًا
+Calendar|Calendrier|التقويم
+Cancel|Annuler|إلغاء
+Card colour {n}|Couleur de carte {n}|لون البطاقة {n}
+Category|Catégorie|الفئة
+Character sheet|Fiche du personnage|بطاقة الشخصية
+Create your character|Créer votre personnage|أنشئ شخصيتك
+DATA|DONNÉES|البيانات
+DAY 1 · YOUR STREAK STARTS TOMORROW|JOUR 1 · VOTRE SÉRIE COMMENCE DEMAIN|اليوم 1 · تبدأ سلسلتك غدًا
+DAY {n} OF STREAK|JOUR {n} DE SÉRIE|اليوم {n} من السلسلة
+DURATION · MIN|DURÉE · MIN|المدة · دقيقة
+Decrease XP for {name}|Réduire les XP pour {name}|إنقاص XP لـ{name}
+Increase XP for {name}|Augmenter les XP pour {name}|زيادة XP لـ{name}
+Description|Description|الوصف
+Due date|Échéance|تاريخ الاستحقاق
+EVERY CATEGORY, ONE MONTH|TOUTES LES CATÉGORIES, UN MOIS|كل الفئات، شهر واحد
+Every category, one month|Toutes les catégories, un mois|كل الفئات، شهر واحد
+EVERYTHING YOU FINISHED, {range}|TOUT CE QUE VOUS AVEZ ACCOMPLI, {range}|كل ما أنجزته، {range}
+EXERCISE|EXERCICE|التمرين
+Every workout, prayer, page and focused hour is experience. Log your real life, watch your character climb Body, Mind, Spirit and Work.|Chaque séance, prière, page et heure de concentration est de l'expérience. Notez votre vraie vie et regardez votre personnage progresser en Corps, Esprit, Âme et Travail.|كل تمرين وصلاة وصفحة وساعة تركيز هي خبرة. سجّل حياتك الحقيقية وشاهد شخصيتك ترتقي في الجسد والعقل والروح والعمل.
+Everyday|Courant|اليومي
+Expense|Dépense|مصروف
+Income|Revenu|دخل
+Export|Exporter|تصدير
+Export PDF|Exporter en PDF|تصدير PDF
+FINISHED ·|TERMINÉS ·|المنتهية ·
+FOCUS SESSION|SÉANCE DE CONCENTRATION|جلسة تركيز
+Fajr through Isha|Du Fajr à l'Icha|من الفجر إلى العشاء
+Finish & rate|Terminer et noter|إنهاء وتقييم
+Finished {title}|{title} terminé|أنهيت {title}
+Five daily prayers|Cinq prières quotidiennes|الصلوات الخمس
+Groceries|Courses|مشتريات البقالة
+H|H|سا
+HEIGHT · CM|TAILLE · CM|الطول · سم
+HISTORY|HISTORIQUE|السجل
+HOME|ACCUEIL|الرئيسية
+HOURS THIS WEEK|HEURES CETTE SEMAINE|ساعات هذا الأسبوع
+Hours|Heures|الساعات
+Hours and focus blocks|Heures et blocs de concentration|الساعات وفترات التركيز
+Import|Importer|استيراد
+It is time for {name}.|C'est l'heure de {name}.|حان وقت {name}.
+LANGUAGE|LANGUE|اللغة
+LAST 4|4 DERNIERS|آخر 4
+LAST 4 DIGITS|4 DERNIERS CHIFFRES|آخر 4 أرقام
+LATER|PLUS TARD|لاحقًا
+Later|Plus tard|لاحقًا
+LAYOUT|DISPOSITION|التخطيط
+Portrait|Portrait|عمودي
+Landscape|Paysage|أفقي
+LEVEL|NIVEAU|المستوى
+LOG AN EXERCISE|NOTER UN EXERCICE|سجّل تمرينًا
+LOG ANYTHING TO START A STREAK|NOTEZ QUELQUE CHOSE POUR LANCER UNE SÉRIE|سجّل أي شيء لتبدأ سلسلة
+LV|NIV|مستوى
+LV 1|NIV 1|مستوى 1
+LV 1 · NOVICE|NIV 1 · NOVICE|مستوى 1 · مبتدئ
+Levels, streaks, badges|Niveaux, séries, badges|المستويات، السلاسل، الأوسمة
+Location or method changed. Tap Update times to apply it.|Lieu ou méthode modifié. Touchez Mettre à jour pour l'appliquer.|تغيّر الموقع أو طريقة الحساب. اضغط تحديث المواقيت لتطبيقه.
+Log|Noter|سجّل
+Log one above.|Notez-en une ci-dessus.|سجّل واحدة في الأعلى.
+Log session · +{xp} XP|Noter la séance · +{xp} XP|سجّل الجلسة · ⁦+{xp} XP⁩
+Log sets and minutes|Notez séries et minutes|سجّل المجموعات والدقائق
+Log workout · +{xp} XP|Noter la séance · +{xp} XP|سجّل التمرين · ⁦+{xp} XP⁩
+Log your first one above.|Notez la première ci-dessus.|سجّل أول واحد في الأعلى.
+Log your hours above.|Notez vos heures ci-dessus.|سجّل ساعاتك في الأعلى.
+MAJOR|MAJOR|MAJOR
+MIN|MIN|دقيقة
+MIN TOTAL|MIN AU TOTAL|دقيقة إجمالًا
+MONEY|ARGENT|المال
+Money|Argent|المال
+Main|Principal|الرئيسي
+Metrics added in step 2|Mesures ajoutées à l'étape 2|تُضاف القياسات في الخطوة 2
+Metrics not set|Mesures non renseignées|لم تُحدَّد القياسات
+NAME|NOM|الاسم
+NET WORTH|PATRIMOINE NET|صافي الثروة
+NEW ACCOUNT|NOUVEAU COMPTE|حساب جديد
+New account|Nouveau compte|حساب جديد
+NICKNAME|NOM DU COMPTE|اسم الحساب
+NO ACCOUNT|AUCUN COMPTE|لا يوجد حساب
+NOTIFICATIONS|NOTIFICATIONS|الإشعارات
+Name your next quest…|Nommez votre prochaine quête…|سمِّ مهمتك القادمة…
+Next month|Mois suivant|الشهر التالي
+Previous month|Mois précédent|الشهر السابق
+No book open|Aucun livre en cours|لا يوجد كتاب مفتوح
+No book open.|Aucun livre en cours.|لا يوجد كتاب مفتوح.
+No focus sessions yet.|Aucune séance de concentration.|لا توجد جلسات تركيز بعد.
+No payments scheduled.|Aucun paiement planifié.|لا توجد مدفوعات مجدولة.
+No quests for today.|Aucune quête aujourd'hui.|لا مهام لهذا اليوم.
+No sessions yet.|Aucune séance.|لا توجد جلسات بعد.
+No transactions on this account yet.|Aucune opération sur ce compte.|لا عمليات على هذا الحساب بعد.
+No workouts yet.|Aucune séance d'entraînement.|لا تمارين بعد.
+Nothing here yet.|Rien pour l'instant.|لا شيء هنا بعد.
+Nothing logged today yet. Log anything to keep your streak.|Rien de noté aujourd'hui. Notez quelque chose pour garder votre série.|لم تسجّل شيئًا اليوم. سجّل أي شيء لتحافظ على سلسلتك.
+Nothing parked.|Rien en attente.|لا شيء مؤجل.
+Nothing scheduled.|Rien de prévu.|لا شيء مجدول.
+Nothing logged yet|Rien de noté|لم يُسجَّل شيء بعد
+Not yet|Pas encore|ليس بعد
+Not logged|Non noté|غير مسجّل
+OF 3|SUR 3|من 3
+ON THE SHELF|SUR L'ÉTAGÈRE|على الرف
+One calendar|Un seul calendrier|تقويم واحد
+One page listing everything you completed between|Une page qui liste tout ce que vous avez accompli du|صفحة واحدة تضم كل ما أنجزته في الفترة
+Open character sheet|Ouvrir la fiche du personnage|افتح بطاقة الشخصية
+PAGES|PAGES|الصفحات
+ PAGES| PAGES| صفحة
+PAST|PASSÉ|الماضي
+PERSONAL DEVELOPMENT · RPG SYSTEM|DÉVELOPPEMENT PERSONNEL · SYSTÈME RPG|تطوير الذات · نظام لعب أدوار
+PLANNED PAYMENTS|PAIEMENTS PLANIFIÉS|المدفوعات المجدولة
+PRAYER TIMES|HORAIRES DE PRIÈRE|مواقيت الصلاة
+PRAYERS|PRIÈRES|الصلوات
+PROFILE · THEME · XP RATES · DATA|PROFIL · THÈME · BARÈME XP · DONNÉES|الملف · المظهر · نقاط XP · البيانات
+Pages|Pages|الصفحات
+Pages, shelves, ratings|Pages, étagères, notes|الصفحات، الرفوف، التقييمات
+Payment name|Nom du paiement|اسم الدفعة
+Photo|Photo|صورة
+Prayer tally, {n} of 35 kept|Bilan des prières, {n} sur 35 accomplies|حصيلة الصلاة، {n} من 35 مؤداة
+QUESTS|QUÊTES|المهام
+QUICK LOG · +{xp} XP|NOTE RAPIDE · +{xp} XP|تسجيل سريع · ⁦+{xp} XP⁩
+Quest cleared|Quête accomplie|أُنجزت المهمة
+Quest reopened|Quête rouverte|أُعيد فتح المهمة
+Quest title|Titre de la quête|عنوان المهمة
+Quest: {title}|Quête : {title}|مهمة: {title}
+Quests|Quêtes|المهام
+READING|LECTURE|القراءة
+REPEATS YOUR LAST · {min} MIN · +{xp} XP|RÉPÈTE LA DERNIÈRE · {min} MIN · +{xp} XP|يكرّر الأخير · {min} دقيقة · ⁦+{xp} XP⁩
+Rate {title} {n} stars|Noter {title} {n} étoiles|قيّم {title} بـ{n} نجوم
+Reading progress and finished books|Progression de lecture et livres terminés|تقدّم القراءة والكتب المنتهية
+Remove background photo|Retirer la photo d'arrière-plan|إزالة صورة الخلفية
+Rent|Loyer|الإيجار
+Reset|Réinitialiser|إعادة ضبط
+Reset all data|Effacer toutes les données|مسح كل البيانات
+Tap again to erase|Touchez encore pour effacer|اضغط مرة أخرى للمسح
+SELECTED|SÉLECTIONNÉ|محدد
+SESSIONS|SÉANCES|الجلسات
+SESSIONS ·|SÉANCES ·|جلسة ·
+SET LOCATION|DÉFINIR LE LIEU|حدّد الموقع
+SET LOCATION ›|DÉFINIR LE LIEU ›|حدّد الموقع ›
+SETTINGS|RÉGLAGES|الإعدادات
+Settings|Réglages|الإعدادات
+STEP 2 OF 2 · CHARACTER SHEET|ÉTAPE 2 SUR 2 · FICHE DU PERSONNAGE|الخطوة 2 من 2 · بطاقة الشخصية
+STUDY LOG|JOURNAL D'ÉTUDE|سجل الدراسة
+SUBJECT|SUJET|الموضوع
+Saved data was unreadable and has been set aside|Les données enregistrées étaient illisibles et ont été mises de côté|تعذّرت قراءة البيانات المحفوظة فوُضعت جانبًا
+Schedule payment|Planifier le paiement|جدولة الدفعة
+Select {name}|Sélectionner {name}|اختر {name}
+Set a city and country, or coordinates, to get prayer times.|Indiquez une ville et un pays, ou des coordonnées, pour obtenir les horaires de prière.|حدّد مدينة وبلدًا، أو إحداثيات، للحصول على مواقيت الصلاة.
+Shelf is empty.|L'étagère est vide.|الرف فارغ.
+Streak at risk|Série en danger|السلسلة في خطر
+THEME ACCENT|COULEUR DU THÈME|لون المظهر
+THIS WEEK|CETTE SEMAINE|هذا الأسبوع
+THIS WEEK · MON TO SUN|CETTE SEMAINE · LUN À DIM|هذا الأسبوع · الإثنين إلى الأحد
+TO LV|AVANT NIV|حتى المستوى
+TODAY|AUJOURD'HUI|اليوم
+TODAY'S WORKOUT|SÉANCE DU JOUR|تمرين اليوم
+TRACKERS|SUIVI|المتابعة
+Trackers|Suivi|المتابعة
+TRANSACTIONS|OPÉRATIONS|العمليات
+Tap Update times to download this month.|Touchez Mettre à jour pour télécharger ce mois.|اضغط تحديث المواقيت لتنزيل هذا الشهر.
+Task|Tâche|المهمة
+This week|Cette semaine|هذا الأسبوع
+Times for {place}, updated {date}.|Horaires pour {place}, mis à jour le {date}.|مواقيت {place}، حُدّثت في {date}.
+Times for {place}.|Horaires pour {place}.|مواقيت {place}.
+Today|Aujourd'hui|اليوم
+Total pages|Nombre de pages|عدد الصفحات
+Track balances, transactions and planned payments.|Suivez soldes, opérations et paiements planifiés.|تابع الأرصدة والعمليات والمدفوعات المجدولة.
+Unknown author|Auteur inconnu|مؤلف غير معروف
+Updating times…|Mise à jour des horaires…|جارٍ تحديث المواقيت…
+Updating…|Mise à jour…|جارٍ التحديث…
+Update times|Mettre à jour|تحديث المواقيت
+Use the {name} accent|Utiliser la couleur {name}|استخدم اللون {name}
+Used for your greeting, age and body metrics. Nothing leaves the device.|Sert à l'accueil, à l'âge et aux mesures du corps. Rien ne quitte l'appareil.|تُستعمل للتحية والعمر وقياسات الجسم. لا شيء يغادر الجهاز.
+WEEK IN REVIEW|BILAN DE LA SEMAINE|حصيلة الأسبوع
+WEEKLY REPORT|RAPPORT HEBDOMADAIRE|التقرير الأسبوعي
+WEIGHT · KG|POIDS · KG|الوزن · كغ
+What did you work on?|Sur quoi avez-vous travaillé ?|على ماذا عملت؟
+When|Quand|متى
+Who is ascending?|Qui entame l'ascension ?|من سيرتقي؟
+Work & study|Travail et études|العمل والدراسة
+Workout|Entraînement|تمرين
+Workout complete|Séance terminée|اكتمل التمرين
+Workout undone|Séance annulée|أُلغي التمرين
+Workouts|Entraînements|التمارين
+Study|Études|الدراسة
+Prayers|Prières|الصلوات
+Week|Semaine|الأسبوع
+XP|XP|XP
+XP EARNED|XP GAGNÉS|XP المكتسبة
+XP RATES|BARÈME XP|نقاط XP
+XP PER ACTIVITY|XP PAR ACTIVITÉ|XP لكل نشاط
+Your log lives on this device. Export a JSON snapshot before switching phones.|Votre journal reste sur cet appareil. Exportez une sauvegarde JSON avant de changer de téléphone.|سجلّك محفوظ على هذا الجهاز. صدّر نسخة JSON احتياطية قبل تغيير الهاتف.
+Your name|Votre nom|اسمك
+Your {n}-day streak ends at midnight. Log anything to keep it.|Votre série de {n} jours s'arrête à minuit. Notez quelque chose pour la garder.|سلسلتك من {n} يوم تنتهي عند منتصف الليل. سجّل أي شيء لتحافظ عليها.
+[YOUR NAME]|[VOTRE NOM]|[اسمك]
+born {date}|né(e) le {date}|مواليد {date}
+hours worked|heures travaillées|ساعات عمل
+min studied|min d'étude|دقيقة دراسة
+of 35 prayers|sur 35 prières|من 35 صلاة
+quests done|quêtes accomplies|مهام منجزة
+workouts|entraînements|تمارين
+{amount} from {account}|{amount} depuis {account}|{amount} من {account}
+{d} {month}, {n} logged|{d} {month}, {n} noté(s)|{d} {month}، {n} مسجّل
+{name} due {date}|{name} à payer le {date}|{name} مستحق في {date}
+{name} logged|{name} noté|سُجّل {name}
+{name} session|Séance {name}|جلسة {name}
+{name}, {min} min|{name}, {min} min|{name}، {min} دقيقة
+{n} H THIS WEEK|{n} H CETTE SEMAINE|{n} سا هذا الأسبوع
+{n} IN PROGRESS · {f} FINISHED|{n} EN COURS · {f} TERMINÉS|{n} قيد القراءة · {f} منتهية
+{n} MIN OF FOCUS|{n} MIN DE CONCENTRATION|{n} دقيقة تركيز
+{n} OF {total} PRAYERS THIS WEEK|{n} SUR {total} PRIÈRES CETTE SEMAINE|{n} من {total} صلاة هذا الأسبوع
+{n} PLANNED PAYMENTS · {total} DUE|{n} PAIEMENTS PLANIFIÉS · {total} À PAYER|{n} مدفوعات مجدولة · {total} مستحقة
+{n} SESSIONS LOGGED|{n} SÉANCES NOTÉES|{n} جلسات مسجّلة
+{n} books · {min} min studied|{n} livres · {min} min d'étude|{n} كتب · {min} دقيقة دراسة
+{n} cm|{n} cm|{n} سم
+{n} h logged|{n} h notées|{n} سا مسجّلة
+{n} h this week|{n} h cette semaine|{n} سا هذا الأسبوع
+{n} kg|{n} kg|{n} كغ
+{n} min studied|{n} min d'étude|{n} دقيقة دراسة
+{n} of 5 prayers kept|{n} prières sur 5 accomplies|{n} من 5 صلوات مؤداة
+{n} pages read|{n} pages lues|{n} صفحة مقروءة
+{n} quests, with category and XP|{n} quêtes, avec catégorie et XP|{n} مهام، مع الفئة وXP
+{n} still open today|{n} encore ouverte(s) aujourd'hui|{n} لم تُنجز بعد اليوم
+{n} quest for today|{n} quête pour aujourd'hui|{n} مهمة لليوم
+{n} quests for today|{n} quêtes pour aujourd'hui|{n} مهام لليوم
+ and more| et d'autres| وغيرها
+{n} study sessions, {h} h of work|{n} séances d'étude, {h} h de travail|{n} جلسات دراسة، {h} سا عمل
+{n} workouts and their minutes|{n} entraînements et leurs minutes|{n} تمارين ودقائقها
+{n} workouts · {min} min|{n} entraînements · {min} min|{n} تمارين · {min} دقيقة
+{n}% prayers kept this week|{n} % des prières accomplies cette semaine|{n}% من الصلوات مؤداة هذا الأسبوع
+{n}-DAY STREAK|SÉRIE DE {n} JOURS|سلسلة {n} يوم
+{open} OPEN · {xp} XP ON THE TABLE|{open} OUVERTES · {xp} XP EN JEU|{open} مفتوحة · {xp} XP في المتناول
+{xp} TOTAL XP · {n} OF 8 BADGES|{xp} XP AU TOTAL · {n} BADGES SUR 8|⁦{xp} XP⁩ إجمالًا · {n} من 8 أوسمة
+{name} on {day}|{name} le {day}|{name} يوم {day}
+{name} on {day} (not yet)|{name} le {day} (pas encore)|{name} يوم {day} (ليس بعد)
+Mark {name} as done|Marquer {name} comme accomplie|علّم {name} كمؤداة
+Mark {name} as not done|Marquer {name} comme non accomplie|ألغِ تعليم {name}
+Mark as done|Marquer comme fait|علّم كمنجز
+Completed today|Fait aujourd'hui|أُنجز اليوم
+Log 10 pages|Noter 10 pages|سجّل 10 صفحات
+Turn off {name}|Désactiver {name}|أوقف {name}
+Turn on {name}|Activer {name}|شغّل {name}
+Turn off reminder for {name}|Désactiver le rappel pour {name}|أوقف التذكير لـ{name}
+Turn on reminder for {name}|Activer le rappel pour {name}|شغّل التذكير لـ{name}
+Still up|Encore debout|ما زلت مستيقظًا
+Good morning|Bonjour|صباح الخير
+Good afternoon|Bon après-midi|طاب يومك
+Good evening|Bonsoir|مساء الخير
+Novice|Novice|مبتدئ
+Seeker|Chercheur|باحث
+Ascendant|Ascendant|مرتقٍ
+Vanguard|Avant-garde|طليعي
+Paragon|Parangon|قدوة
+Sky|Ciel|سماوي
+Coral|Corail|مرجاني
+Teal|Sarcelle|فيروزي
+Violet|Violet|بنفسجي
+Indigo|Indigo|نيلي
+Amber|Ambre|كهرماني
+Fajr|Fajr|الفجر
+Dhuhr|Dhuhr|الظهر
+Asr|Asr|العصر
+Maghrib|Maghrib|المغرب
+Isha|Icha|العشاء
+First Light|Première lueur|أول النور
+30 Fajr prayers kept|30 prières du Fajr accomplies|30 صلاة فجر مؤداة
+Iron Will|Volonté de fer|إرادة حديدية
+7-day workout streak|7 jours d'entraînement d'affilée|7 أيام تمرين متتالية
+Night Owl|Oiseau de nuit|ساهر الليل
+20 Isha prayers kept|20 prières de l'Icha accomplies|20 صلاة عشاء مؤداة
+Deep Focus|Concentration profonde|تركيز عميق
+10 h study in a week|10 h d'étude en une semaine|10 ساعات دراسة في أسبوع
+Page Turner|Dévoreur de livres|قارئ نهم
+Finish 5 books|Terminer 5 livres|أنهِ 5 كتب
+Unbroken|Inarrêtable|بلا انقطاع
+30-day streak|Série de 30 jours|سلسلة 30 يومًا
+Balanced|Équilibré|متوازن
+Every stat at level 10|Chaque attribut au niveau 10|كل الصفات في المستوى 10
+Double Digits|Deux chiffres|رقمان
+Reach level 20|Atteindre le niveau 20|بلوغ المستوى 20
+Prayer times|Horaires de prière|مواقيت الصلاة
+FIVE REMINDERS DAILY|CINQ RAPPELS PAR JOUR|خمسة تذكيرات يوميًا
+Quest due|Quête à faire|مهمة مستحقة
+MORNING AND EVENING|MATIN ET SOIR|صباحًا ومساءً
+IF NOTHING LOGGED BY 21:00|SI RIEN N'EST NOTÉ À 21:00|إن لم يُسجَّل شيء قبل 21:00
+Planned payments|Paiements planifiés|المدفوعات المجدولة
+TWO DAYS BEFORE DUE|DEUX JOURS AVANT L'ÉCHÉANCE|قبل الاستحقاق بيومين
+Prayer|Prière|الصلاة
+Quest|Quête|المهمة
+Work session|Séance de travail|جلسة عمل
+Study session|Séance d'étude|جلسة دراسة
+City|Ville|المدينة
+Coordinates|Coordonnées|الإحداثيات
+CITY|VILLE|المدينة
+COUNTRY|PAYS|البلد
+LATITUDE|LATITUDE|خط العرض
+LONGITUDE|LONGITUDE|خط الطول
+CALCULATION METHOD|MÉTHODE DE CALCUL|طريقة الحساب
+Standard|Standard|الجمهور
+Shafi'i, Maliki, Hanbali|Chaféite, malékite, hanbalite|الشافعي، المالكي، الحنبلي
+Hanafi|Hanafite|الحنفي
+Later Asr|Asr plus tardif|عصر متأخر
+Preview|Aperçu|معاينة
+Storage is full. Recent changes are not saved|Le stockage est plein. Les derniers changements ne sont pas enregistrés|التخزين ممتلئ. لم تُحفظ التغييرات الأخيرة
+Could not save your data|Impossible d'enregistrer vos données|تعذّر حفظ بياناتك
+Not enough space to keep that photo|Pas assez de place pour garder cette photo|لا توجد مساحة كافية لحفظ هذه الصورة
+Could not save that photo|Impossible d'enregistrer cette photo|تعذّر حفظ هذه الصورة
+Notifications are off for Major in Android settings|Les notifications de Major sont désactivées dans les réglages Android|إشعارات Major متوقفة في إعدادات أندرويد
+That file is not an image this device can read|Ce fichier n'est pas une image lisible par cet appareil|هذا الملف ليس صورة يستطيع الجهاز قراءتها
+Data imported|Données importées|استُوردت البيانات
+Could not read that file|Impossible de lire ce fichier|تعذّرت قراءة هذا الملف
+Saved to {where}|Enregistré dans {where}|حُفظ في {where}
+Ready to share {name}|{name} prêt à être partagé|{name} جاهز للمشاركة
+Could not save {name}|Impossible d'enregistrer {name}|تعذّر حفظ {name}
+That file is not valid JSON|Ce fichier n'est pas un JSON valide|هذا الملف ليس JSON صالحًا
+That file is not a Major export|Ce fichier n'est pas une sauvegarde Major|هذا الملف ليس نسخة احتياطية من Major
+That file was made by an earlier test build and has no real dates|Ce fichier vient d'une ancienne version de test et n'a pas de vraies dates|هذا الملف من نسخة تجريبية قديمة ولا يحوي تواريخ حقيقية
+The "{k}" section is damaged|La section « {k} » est endommagée|القسم «{k}» تالف
+Unexpected response|Réponse inattendue|استجابة غير متوقعة
+No times in response|Aucun horaire dans la réponse|لا مواقيت في الاستجابة
+No connection. Times will update when you are back online.|Pas de connexion. Les horaires se mettront à jour au retour du réseau.|لا يوجد اتصال. ستُحدَّث المواقيت عند عودة الإنترنت.
+Location not found. Check the spelling of the city and country.|Lieu introuvable. Vérifiez l'orthographe de la ville et du pays.|الموقع غير موجود. تحقّق من كتابة المدينة والبلد.
+The prayer-time service did not answer correctly. Try again later.|Le service des horaires n'a pas répondu correctement. Réessayez plus tard.|خدمة المواقيت لم تستجب بشكل صحيح. حاول لاحقًا.
+Algeria (Ministry of Religious Affairs)|Algérie (ministère des Affaires religieuses)|الجزائر (وزارة الشؤون الدينية)
+Muslim World League|Ligue islamique mondiale|رابطة العالم الإسلامي
+Egyptian General Authority of Survey|Autorité générale égyptienne d'arpentage|الهيئة المصرية العامة للمساحة
+Umm Al-Qura University, Makkah|Université Umm Al-Qura, La Mecque|جامعة أم القرى، مكة المكرمة
+Morocco|Maroc|المغرب
+Tunisia|Tunisie|تونس
+Islamic Society of North America|Société islamique d'Amérique du Nord|الجمعية الإسلامية لأمريكا الشمالية
+University of Islamic Sciences, Karachi|Université des sciences islamiques, Karachi|جامعة العلوم الإسلامية، كراتشي
+Gulf Region|Région du Golfe|منطقة الخليج
+Kuwait|Koweït|الكويت
+Qatar|Qatar|قطر
+Dubai|Dubaï|دبي
+Jordan|Jordanie|الأردن
+Diyanet, Turkey|Diyanet, Turquie|ديانت، تركيا
+Union des Organisations Islamiques de France|Union des Organisations Islamiques de France|اتحاد المنظمات الإسلامية في فرنسا
+Comunidade Islamica de Lisboa|Communauté islamique de Lisbonne|الجالية الإسلامية في لشبونة
+Spiritual Administration of Muslims of Russia|Direction spirituelle des musulmans de Russie|الإدارة الدينية لمسلمي روسيا
+Majlis Ugama Islam Singapura|Majlis Ugama Islam Singapura|المجلس الإسلامي في سنغافورة
+JAKIM, Malaysia|JAKIM, Malaisie|جاكيم، ماليزيا
+Kemenag, Indonesia|Kemenag, Indonésie|وزارة الشؤون الدينية، إندونيسيا
+Moonsighting Committee Worldwide|Moonsighting Committee Worldwide|لجنة رؤية الهلال العالمية
+Institute of Geophysics, University of Tehran|Institut de géophysique, Université de Téhéran|معهد الجيوفيزياء، جامعة طهران
+Shia Ithna-Ashari, Leva Institute, Qum|Chiite duodécimain, Institut Leva, Qom|الشيعة الاثنا عشرية، معهد ليفا، قم
+{greet}, {name}|{greet}, {name}|{greet}، {name}
+{page} / {pages} PAGES|{page} / {pages} PAGES|{page} من {pages} صفحة
+QUESTS COMPLETED|QUÊTES ACCOMPLIES|المهام المنجزة
+Nothing ticked off this week.|Rien de coché cette semaine.|لم تُنجز أي مهمة هذا الأسبوع.
+WORKOUTS|ENTRAÎNEMENTS|التمارين
+No sessions logged this week.|Aucune séance notée cette semaine.|لا تمارين مسجّلة هذا الأسبوع.
+PRAYERS KEPT|PRIÈRES ACCOMPLIES|الصلوات المؤداة
+STUDY|ÉTUDES|الدراسة
+No focus sessions this week.|Aucune séance de concentration cette semaine.|لا جلسات تركيز هذا الأسبوع.
+WORK|TRAVAIL|العمل
+No hours logged this week.|Aucune heure notée cette semaine.|لا ساعات عمل مسجّلة هذا الأسبوع.
+Finished|Terminé|منتهٍ
+OVERALL|GLOBAL|الإجمالي
+{n} min|{n} min|{n} دقيقة
+{n} h|{n} h|{n} سا
+{n} of {total}|{n} sur {total}|{n} من {total}
+{n} sessions · {min} min|{n} séances · {min} min|{n} جلسات · {min} دقيقة
+{n} XP total|{n} XP au total|⁦{n} XP⁩ إجمالًا
+{name} · Level {n} {title} · {d}-day streak · {xp} XP total|{name} · Niveau {n} {title} · série de {d} jours · {xp} XP au total|{name} · المستوى {n} {title} · سلسلة {d} يوم · ⁦{xp} XP⁩ إجمالًا
+Generated on this device from your Major log, {date}.|Créé sur cet appareil à partir de votre journal Major, le {date}.|أُنشئ على هذا الجهاز من سجل Major الخاص بك، {date}.
+MAJOR · PAGE {n} OF {total}|MAJOR · PAGE {n} SUR {total}|MAJOR · صفحة {n} من {total}
+Send {name}|Envoyer {name}|إرسال {name}

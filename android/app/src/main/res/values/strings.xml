@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Major</string>
+    <string name="title_activity_main">Major</string>
+    <string name="package_name">raid.major.app</string>
+    <string name="custom_url_scheme">raid.major.app</string>
+</resources>
