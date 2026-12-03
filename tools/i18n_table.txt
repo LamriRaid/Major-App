@@ -57,9 +57,9 @@ QST|QUÊ|مهام
 Book finished|Livre terminé|أُنهي الكتاب
 Book title|Titre du livre|عنوان الكتاب
 Books|Livres|الكتب
-CALENDAR|CALENDRIER|التقويم
+CALENDAR|AGENDA|التقويم
 CARD COLOUR|COULEUR DE LA CARTE|لون البطاقة
-CHARACTER|PERSONNAGE|الشخصية
+CHARACTER|HÉROS|الشخصية
 CHARACTER PREVIEW|APERÇU DU PERSONNAGE|معاينة الشخصية
 CHARACTER ›|PERSONNAGE ›|الشخصية ›
 CURRENTLY READING|EN COURS DE LECTURE|أقرأ حاليًا

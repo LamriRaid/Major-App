@@ -1,0 +1,125 @@
+MAJOR - GOOGLE PLAY STORE LISTING
+Copy each part into Play Console > Grow users > Store presence > Main store listing.
+Limits: app name 30 characters, short description 80, full description 4000.
+
+=====================================================================
+ENGLISH (en-US) - default language
+=====================================================================
+
+App name:
+Major: Level Up Your Life
+
+Short description:
+Turn prayers, workouts, reading and work into XP. Private: nothing leaves you.
+
+Full description:
+Major turns your real life into a character that levels up.
+
+Every prayer you keep, workout you finish, page you read and hour you focus earns experience points for your character's four attributes: Body, Mind, Spirit and Work. Build a daily streak, unlock badges and watch your level climb.
+
+WHAT YOU CAN TRACK
+- The five daily prayers, with prayer times for your city
+- Quests: your daily tasks, each tied to an attribute
+- Workouts, with minutes
+- Books: pages read, progress and ratings
+- Work hours and study sessions
+- Money: up to three accounts, income and expenses, and planned payments with reminders (Algerian dinar)
+
+SEE YOUR PROGRESS
+- Character sheet with your level, title and badges
+- Calendar of everything you did, day by day
+- Week in review, and a weekly PDF report you can save or share
+
+YOURS AND PRIVATE
+- No account, no ads, no tracking. Everything stays on your phone.
+- Back up your data to a file and restore it on any phone.
+- English, French and Arabic, with a full right-to-left layout.
+- Portrait or landscape layout.
+
+Prayer times come from the free Aladhan service. Only the city or coordinates you enter are sent to it.
+
+=====================================================================
+FRANÇAIS (fr-FR)
+=====================================================================
+
+Nom de l'application:
+Major : progressez dans la vie
+
+Description courte:
+Prières, sport, lecture et travail deviennent de l'XP. Privé : rien ne sort.
+
+Description complète:
+Major transforme votre vraie vie en un personnage qui monte de niveau.
+
+Chaque prière accomplie, séance terminée, page lue et heure de concentration rapporte des points d'expérience aux quatre attributs de votre personnage : Corps, Esprit, Âme et Travail. Construisez une série quotidienne, débloquez des badges et regardez votre niveau grimper.
+
+CE QUE VOUS POUVEZ SUIVRE
+- Les cinq prières quotidiennes, avec les horaires de votre ville
+- Les quêtes : vos tâches du jour, chacune liée à un attribut
+- Les entraînements, avec leur durée
+- Les livres : pages lues, progression et notes
+- Les heures de travail et les séances d'étude
+- L'argent : jusqu'à trois comptes, revenus et dépenses, paiements planifiés avec rappels (dinar algérien)
+
+VOYEZ VOS PROGRÈS
+- Fiche du personnage avec niveau, titre et badges
+- Calendrier de tout ce que vous avez fait, jour par jour
+- Bilan de la semaine et rapport PDF hebdomadaire à enregistrer ou partager
+
+À VOUS, ET PRIVÉ
+- Pas de compte, pas de publicité, pas de suivi. Tout reste sur votre téléphone.
+- Sauvegardez vos données dans un fichier et restaurez-les sur n'importe quel téléphone.
+- Anglais, français et arabe, avec une mise en page complète de droite à gauche.
+- Disposition portrait ou paysage.
+
+Les horaires de prière viennent du service gratuit Aladhan. Seuls la ville ou les coordonnées que vous saisissez lui sont envoyées.
+
+=====================================================================
+العربية (ar)
+=====================================================================
+
+اسم التطبيق:
+Major: ارتقِ بحياتك
+
+الوصف المختصر:
+الصلاة والرياضة والقراءة والعمل تتحول إلى نقاط خبرة. خصوصيتك محفوظة بالكامل.
+
+الوصف الكامل:
+يحوّل Major حياتك الحقيقية إلى شخصية ترتقي في المستويات.
+
+كل صلاة تؤديها، وكل تمرين تنهيه، وكل صفحة تقرؤها، وكل ساعة تركيز، تمنحك نقاط خبرة للصفات الأربع لشخصيتك: الجسد والعقل والروح والعمل. ابنِ سلسلة يومية، واحصل على الأوسمة، وشاهد مستواك يرتفع.
+
+ما يمكنك متابعته
+- الصلوات الخمس، مع مواقيت الصلاة لمدينتك
+- المهام: مهامك اليومية، كل منها مرتبطة بصفة
+- التمارين ومدتها
+- الكتب: الصفحات المقروءة والتقدم والتقييم
+- ساعات العمل وجلسات الدراسة
+- المال: حتى ثلاثة حسابات، المداخيل والمصاريف، والمدفوعات المجدولة مع التذكير (بالدينار الجزائري)
+
+تابع تقدمك
+- بطاقة الشخصية مع المستوى واللقب والأوسمة
+- تقويم لكل ما أنجزته يومًا بيوم
+- حصيلة الأسبوع وتقرير أسبوعي PDF يمكنك حفظه أو مشاركته
+
+لك وحدك وبخصوصية تامة
+- لا حساب، لا إعلانات، لا تتبع. كل شيء يبقى على هاتفك.
+- احفظ نسخة احتياطية من بياناتك في ملف واسترجعها على أي هاتف.
+- العربية والفرنسية والإنجليزية، مع واجهة كاملة من اليمين إلى اليسار.
+- وضع عمودي أو أفقي.
+
+مواقيت الصلاة مصدرها خدمة Aladhan المجانية. لا يُرسل إليها سوى المدينة أو الإحداثيات التي تكتبها.
+
+=====================================================================
+OTHER FIELDS
+=====================================================================
+Category: Lifestyle  (or Productivity)
+Tags: Habit tracker, Productivity, Lifestyle
+Contact email: your email (required, shown publicly on the store page)
+Privacy policy URL: https://github.com/LamriRaid/major/blob/main/PRIVACY.md
+Website (optional): https://github.com/LamriRaid/major
+
+Graphics (in this folder):
+- App icon: app-icon-512.png
+- Feature graphic: feature-graphic-1024x500.png
+- Phone screenshots: screenshots/  (en-*.jpg, fr-*.jpg, ar-*.jpg for each language; 2 to 8 per language)
