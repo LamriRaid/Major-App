@@ -268,10 +268,10 @@ try {
   $apk = Join-Path $Root 'android\app\build\outputs\apk\release\app-release.apk'
   $aab = Join-Path $Root 'android\app\build\outputs\bundle\release\app-release.aab'
   if (-not (Test-Path $apk) -or -not (Test-Path $aab)) { throw "The app files were not produced. Please send me build-log.txt from this folder." }
-  $Out = Join-Path $Desktop 'Major release'
-  New-Item -ItemType Directory -Path $Out -Force | Out-Null
-  $out    = Join-Path $Out "Major-$version.apk"
-  $outAab = Join-Path $Out "Major-$version.aab"
+  $RelDir = Join-Path $Desktop 'Major release'   # (PowerShell names ignore case, so not $Out)
+  New-Item -ItemType Directory -Path $RelDir -Force | Out-Null
+  $out    = Join-Path $RelDir "Major-$version.apk"
+  $outAab = Join-Path $RelDir "Major-$version.aab"
   Copy-Item $apk $out -Force
   Copy-Item $aab $outAab -Force
   $size = [math]::Round((Get-Item $out).Length / 1MB, 1)
