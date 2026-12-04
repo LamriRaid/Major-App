@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../www/fonts.css">
 <style>
   html,body{margin:0;padding:0}
   .c{position:relative;overflow:hidden}
@@ -9,13 +9,15 @@
 <script>
 const q = new URLSearchParams(location.search), kind = q.get('k'), S = Number(q.get('s'));
 const grid = Math.round(S / 1024 * 44);               // same blueprint grid, scaled to the canvas
-const chev = (size, color, sw) => `<svg width="${size}" height="${size}" viewBox="0 1 24 24" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13l6-6 6 6M6 19l6-6 6 6"/></svg>`;
+/* The RB brand mark (traced from the brand logo, see rb.py), in the app's blue. */
+const RB = (size, color) => `<svg width="${size}" height="${size}" viewBox="0 0 200 200"><circle cx="100" cy="100" r="93" fill="none" stroke="${color}" stroke-width="3.6"/><g transform="translate(100 100) scale(.74) translate(-102 -102.7)"><path fill="${color}" fill-rule="evenodd" d="M46.0 31.0 L46.0 131.0 L61.0 116.0 L61.0 50.0 Z M48.4 28.5 L63.2 47.9 L89.8 48.0 L94.2 56.6 L90.2 67.0 L63.9 67.2 L63.2 85.4 L89.6 87.1 L94.8 94.9 L94.9 176.6 L147.2 176.9 L158.8 148.1 L151.9 130.5 L158.8 111.0 L147.8 83.0 L108.8 82.5 L112.6 103.4 L138.1 103.6 L142.1 110.9 L138.4 120.0 L110.2 120.0 L109.9 90.8 L101.6 76.2 L110.1 55.4 L98.8 28.9 Z M110.0 139.2 L138.1 139.2 L142.0 147.9 L138.2 156.0 L110.0 156.0 Z"/></g></svg>`;
+const chev = (size, color) => RB(size, color);
 let html = '';
-if (kind === 'icon') html = `<div class="c dark" style="width:${S}px;height:${S}px;background-size:${grid}px ${grid}px"><div class="mark">${chev(S*0.62,'#1E90D2',2.1)}</div></div>`;
-if (kind === 'fg') html = `<div class="c" style="width:${S}px;height:${S}px"><div class="mark">${chev(S*0.62,'#1E90D2',2.1)}</div></div>`;
+if (kind === 'icon') html = `<div class="c dark" style="width:${S}px;height:${S}px;background-size:${grid}px ${grid}px"><div class="mark">${chev(S*0.8,'#1E90D2')}</div></div>`;
+if (kind === 'fg') html = `<div class="c" style="width:${S}px;height:${S}px"><div class="mark">${chev(S*0.68,'#1E90D2')}</div></div>`;
 if (kind === 'bg') html = `<div class="c dark" style="width:${S}px;height:${S}px;background-size:${grid}px ${grid}px"></div>`;
 if (kind === 'splash') html = `<div class="c dark" style="width:${S}px;height:${S}px;background-size:${Math.round(S/2732*44)}px ${Math.round(S/2732*44)}px">
-  <div class="mark" style="display:flex;flex-direction:column;align-items:center;gap:${S*0.012}px">${chev(S*0.16,'#1E90D2',2.1)}
+  <div class="mark" style="display:flex;flex-direction:column;align-items:center;gap:${S*0.012}px">${chev(S*0.2,'#1E90D2')}
   <div class="word" style="font-size:${S*0.045}px;line-height:1">MAJOR</div></div></div>`;
 document.body.innerHTML = html;
 </script></body></html>
